@@ -1,10 +1,37 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-29T04:46:35.163443+08:00",
+  "fetchedAt": "2026-11-29T09:54:27.832001+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-11-29",
   "historyTo": "2026-11-29",
   "notices": [
+    {
+      "code": "3432",
+      "company": "台端",
+      "date": "2026-11-28",
+      "time": "192028",
+      "title": "依臺灣證券交易所股份有限公司臺證上一字第1121801204\r\n號函辦理",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3432"
+    },
+    {
+      "code": "2023",
+      "company": "燁輝",
+      "date": "2026-11-28",
+      "time": "142943",
+      "title": "公告本公司第二十六次買回庫藏股執行情形",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2023"
+    },
+    {
+      "code": "8104",
+      "company": "錸寶",
+      "date": "2026-11-28",
+      "time": "105617",
+      "title": "變更公告115.11.02代重要子公司\r\n瀚泰能源股份有限公司公告董事會決議\r\n通過辦理現金增資發行新股事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8104"
+    },
     {
       "code": "7855",
       "company": "和運租車",
@@ -97200,8 +97227,8 @@
   "sourceStats": [
     {
       "source": "TWSE Open Data",
-      "rows": 107,
-      "notices": 107,
+      "rows": 3,
+      "notices": 3,
       "ok": true
     },
     {
@@ -97217,12 +97244,6 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-11-29",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-11-26",
       "notices": 0,
       "ok": false
@@ -97235,13 +97256,19 @@
     },
     {
       "source": "MOPS 重大訊息",
+      "date": "2026-11-29",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
       "date": "2026-11-28",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-11-25",
+      "date": "2026-11-22",
       "notices": 0,
       "ok": false
     },
@@ -97253,13 +97280,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-11-24",
+      "date": "2026-11-25",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-11-22",
+      "date": "2026-11-24",
       "notices": 0,
       "ok": false
     },
