@@ -1,10 +1,37 @@
 {
   "ok": true,
-  "fetchedAt": "2026-11-30T09:09:23.203724+08:00",
+  "fetchedAt": "2026-11-30T18:20:10.906944+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-11-30",
   "historyTo": "2026-11-30",
   "notices": [
+    {
+      "code": "6474",
+      "company": "維夫拉克控股",
+      "date": "2026-11-29",
+      "time": "70004",
+      "title": "公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股\r\n股份有限公司」，公告期間：115年11月16日至116年2月15日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6474"
+    },
+    {
+      "code": "3489",
+      "company": "長耀地產",
+      "date": "2026-11-29",
+      "time": "70004",
+      "title": "公告本公司名稱由「森寶開發股份有限公司」更名為 \r\n「長耀地產投資股份有限公司」，公告期間：\r\n115年11月4日至116年2月3日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3489"
+    },
+    {
+      "code": "3615",
+      "company": "安可",
+      "date": "2026-11-29",
+      "time": "205832",
+      "title": "更正:本公司擬認購關係人瀚泰能源股份有限公司甲種可轉換累積特別股",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3615"
+    },
     {
       "code": "2727",
       "company": "王品",
@@ -13,6 +40,15 @@
       "title": "公告委外訂位服務廠商發生資訊安全事件",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2727"
+    },
+    {
+      "code": "6841",
+      "company": "長佳智能",
+      "date": "2026-11-29",
+      "time": "200012",
+      "title": "公告本公司買回庫藏股期間屆滿及執行情形",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6841"
     },
     {
       "code": "2376",
@@ -97323,8 +97359,8 @@
     },
     {
       "source": "TPEx Open Data OTC",
-      "rows": 5,
-      "notices": 5,
+      "rows": 4,
+      "notices": 4,
       "ok": true
     },
     {
@@ -97334,13 +97370,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-11-30",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-11-27",
+      "date": "2026-11-29",
       "notices": 0,
       "ok": false
     },
@@ -97352,13 +97382,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-11-29",
+      "date": "2026-11-27",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "notices": 0,
       "ok": false
     },
@@ -97370,13 +97400,19 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-11-23",
+      "date": "2026-11-25",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
       "date": "2026-11-24",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-11-23",
       "notices": 0,
       "ok": false
     },
