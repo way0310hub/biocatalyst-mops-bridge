@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-04T16:53:15.762588+08:00",
+  "fetchedAt": "2026-12-05T01:45:38.669708+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
-  "historyFrom": "2025-12-04",
-  "historyTo": "2026-12-04",
+  "historyFrom": "2025-12-05",
+  "historyTo": "2026-12-05",
   "notices": [
     {
       "code": "2364",
@@ -103288,24 +103288,6 @@
       "title": "更正本公司114年第一次股東臨時會議事手冊及議案參考資料",
       "source": "MOPS 歷史重大訊息（官方網頁查詢）",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7729"
-    },
-    {
-      "code": "6696",
-      "company": "仁新*",
-      "date": "2025-12-04",
-      "time": "16:11:25",
-      "title": "本公司受邀參加富邦證券舉辦之2025富邦生技產業企業日",
-      "source": "MOPS 歷史重大訊息（官方網頁查詢）",
-      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6696"
-    },
-    {
-      "code": "6696",
-      "company": "仁新*",
-      "date": "2025-12-04",
-      "time": "08:59:18",
-      "title": "代重要子公司Belite Bio, Inc公告完成現金增資",
-      "source": "MOPS 歷史重大訊息（官方網頁查詢）",
-      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6696"
     }
   ],
   "sourceStats": [
@@ -103328,19 +103310,13 @@
     },
     {
       "source": "MOPS 重大訊息",
+      "date": "2026-12-04",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
       "date": "2026-12-02",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-01",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-11-30",
       "notices": 0,
       "ok": false
     },
@@ -103352,25 +103328,31 @@
     },
     {
       "source": "MOPS 重大訊息",
+      "date": "2026-12-05",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-11-30",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
       "date": "2026-11-28",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-04",
+      "date": "2026-12-01",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
       "date": "2026-11-29",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-11-27",
       "notices": 0,
       "ok": false
     },
