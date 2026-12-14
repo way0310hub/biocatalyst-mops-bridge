@@ -1,10 +1,46 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-13T17:02:37.549049+08:00",
+  "fetchedAt": "2026-12-14T09:15:25.373467+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
-  "historyFrom": "2025-12-13",
-  "historyTo": "2026-12-13",
+  "historyFrom": "2025-12-14",
+  "historyTo": "2026-12-14",
   "notices": [
+    {
+      "code": "6589",
+      "company": "台康生技",
+      "date": "2026-12-13",
+      "time": "234559",
+      "title": "本公司向美國食品藥物管理局(FDA)提交生物相似藥EG1206A\r\n(Pertuzumab Biosimilar)液體注射劑420毫克產品\r\n之上市許可申請",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6589"
+    },
+    {
+      "code": "3149",
+      "company": "正達",
+      "date": "2026-12-13",
+      "time": "224956",
+      "title": "代美國孫公司 Lachesis Systems Inc.公告：\r\n與Aerkomm Inc.共同與中東某國家之國防供應\r\n商簽訂無人載具及其相關零件之採購框架協議",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3149"
+    },
+    {
+      "code": "3494",
+      "company": "誠研",
+      "date": "2026-12-13",
+      "time": "220531",
+      "title": "本公司立可得系統發生資通安全事件及服務恢復說明",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3494"
+    },
+    {
+      "code": "6598",
+      "company": "ABC-KY",
+      "date": "2026-12-13",
+      "time": "214018",
+      "title": "代子公司Applied BioCode,Inc.公告與HealthTrackRx簽訂\r\n供貨合約",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6598"
+    },
     {
       "code": "6870",
       "company": "騰雲",
@@ -112365,8 +112401,8 @@
   "sourceStats": [
     {
       "source": "TWSE Open Data",
-      "rows": 1,
-      "notices": 1,
+      "rows": 4,
+      "notices": 4,
       "ok": true
     },
     {
@@ -112388,12 +112424,6 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-10",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-12",
       "notices": 0,
       "ok": false
@@ -112406,13 +112436,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-07",
+      "date": "2026-12-10",
       "notices": 0,
       "ok": false
     },
@@ -112424,7 +112454,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-09",
       "notices": 0,
       "ok": false
     },
