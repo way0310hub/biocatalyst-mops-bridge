@@ -1,10 +1,1549 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-17T01:28:58.411569+08:00",
+  "fetchedAt": "2026-12-17T07:31:22.141552+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-17",
   "historyTo": "2026-12-17",
   "notices": [
+    {
+      "code": "2317",
+      "company": "鴻海",
+      "date": "2026-12-16",
+      "time": "231625",
+      "title": "代子公司利億國際投資股份有限公司公告取得EMP Auto sp. z o. o.之股份",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2317"
+    },
+    {
+      "code": "9921",
+      "company": "巨大",
+      "date": "2026-12-16",
+      "time": "221625",
+      "title": "美國海關暨邊境保護局（CBP）撤除對本公司\r\n台灣製造據點暫扣令（WRO）",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9921"
+    },
+    {
+      "code": "2849",
+      "company": "安泰銀",
+      "date": "2026-12-16",
+      "time": "212248",
+      "title": "公告本公司董事會決議召開116年第1次股東臨時會相關事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2849"
+    },
+    {
+      "code": "2849",
+      "company": "安泰銀",
+      "date": "2026-12-16",
+      "time": "210557",
+      "title": "公告本公司董事會決議通過與中國信託金融控股股份有限公司\r\n股份轉換事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2849"
+    },
+    {
+      "code": "9904",
+      "company": "寶成",
+      "date": "2026-12-16",
+      "time": "204724",
+      "title": "代子公司香港勝道有限公司公告取得債券",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9904"
+    },
+    {
+      "code": "2891",
+      "company": "中信金",
+      "date": "2026-12-16",
+      "time": "195957",
+      "title": "公告本公司董事會召開116年第一次股東臨時會相關事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2891"
+    },
+    {
+      "code": "2891",
+      "company": "中信金",
+      "date": "2026-12-16",
+      "time": "194839",
+      "title": "中信金控公告董事會決議取得安泰商業銀行100%股權",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2891"
+    },
+    {
+      "code": "6957",
+      "company": "裕慶-KY",
+      "date": "2026-12-16",
+      "time": "194128",
+      "title": "公告本公司董事會通過大陸投資相關事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6957"
+    },
+    {
+      "code": "6957",
+      "company": "裕慶-KY",
+      "date": "2026-12-16",
+      "time": "194059",
+      "title": "公告本公司董事會通過收購案相關事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6957"
+    },
+    {
+      "code": "6937",
+      "company": "天虹",
+      "date": "2026-12-16",
+      "time": "190650",
+      "title": "公告本公司申請展延國內第一次無擔保轉換公司債募集期間",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6937"
+    },
+    {
+      "code": "6957",
+      "company": "裕慶-KY",
+      "date": "2026-12-16",
+      "time": "185909",
+      "title": "本公司經證交所同意，自115年12月17日起恢復交易",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6957"
+    },
+    {
+      "code": "8271",
+      "company": "宇瞻",
+      "date": "2026-12-16",
+      "time": "185728",
+      "title": "本公司與聯貸銀行團簽訂聯合授信合約",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8271"
+    },
+    {
+      "code": "8045",
+      "company": "達運光電",
+      "date": "2026-12-16",
+      "time": "183833",
+      "title": "公告本公司因會計師事務所內部組織調整更換會計師",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8045"
+    },
+    {
+      "code": "8045",
+      "company": "達運光電",
+      "date": "2026-12-16",
+      "time": "183735",
+      "title": "公告本公司董事會決議買回庫藏股",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8045"
+    },
+    {
+      "code": "4526",
+      "company": "東台",
+      "date": "2026-12-16",
+      "time": "182445",
+      "title": "公告本公司將於115年12月18日受邀參加中信證券舉辦之法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4526"
+    },
+    {
+      "code": "9929",
+      "company": "秋雨",
+      "date": "2026-12-16",
+      "time": "181743",
+      "title": "公告本公司董事會決議事項",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9929"
+    },
+    {
+      "code": "8070",
+      "company": "長華*",
+      "date": "2026-12-16",
+      "time": "181712",
+      "title": "公告本公司董事會決議買回本公司股份",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8070"
+    },
+    {
+      "code": "8070",
+      "company": "長華*",
+      "date": "2026-12-16",
+      "time": "181623",
+      "title": "公告本公司設置永續長",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8070"
+    },
+    {
+      "code": "3018",
+      "company": "隆銘綠能",
+      "date": "2026-12-16",
+      "time": "181511",
+      "title": "(補充說明)公告本公司向行政院公共工程委員會申請法務部\r\n矯正署八德外役監獄新建統包工程之履約爭議調解",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3018"
+    },
+    {
+      "code": "2545",
+      "company": "皇翔",
+      "date": "2026-12-16",
+      "time": "181105",
+      "title": "新北市永和區保福段531-2地號等15筆之追加承攬工程契約(市場棟)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2545"
+    },
+    {
+      "code": "2545",
+      "company": "皇翔",
+      "date": "2026-12-16",
+      "time": "181000",
+      "title": "新北市永和區保福段453地號等221筆之追加工程承攬合約(住宅棟）",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2545"
+    },
+    {
+      "code": "2545",
+      "company": "皇翔",
+      "date": "2026-12-16",
+      "time": "180854",
+      "title": "新北市土城區明德段188、189、189-1、190、191地號等5筆土地之承攬工程契約",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2545"
+    },
+    {
+      "code": "2545",
+      "company": "皇翔",
+      "date": "2026-12-16",
+      "time": "180721",
+      "title": "依公開發行公司資金貸與及背書保證處理準則第25條\r\n第一項第四款規定公告新增背書保證資訊",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2545"
+    },
+    {
+      "code": "4958",
+      "company": "臻鼎-KY",
+      "date": "2026-12-16",
+      "time": "180418",
+      "title": "代子公司禮鼎半導體科技(深圳)股份有限公司公告取得機器設備",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4958"
+    },
+    {
+      "code": "4958",
+      "company": "臻鼎-KY",
+      "date": "2026-12-16",
+      "time": "180403",
+      "title": "代子公司禮鼎半導體科技(深圳)股份有限公司公告取得機器設備",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4958"
+    },
+    {
+      "code": "2303",
+      "company": "聯電",
+      "date": "2026-12-16",
+      "time": "180249",
+      "title": "公告本公司取得無形資產之相關資料",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2303"
+    },
+    {
+      "code": "2303",
+      "company": "聯電",
+      "date": "2026-12-16",
+      "time": "180038",
+      "title": "本公司董事會通過資本預算執行案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2303"
+    },
+    {
+      "code": "6272",
+      "company": "驊陞",
+      "date": "2026-12-16",
+      "time": "175857",
+      "title": "本公司受邀參加宏遠證券舉辦之法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6272"
+    },
+    {
+      "code": "2331",
+      "company": "精英",
+      "date": "2026-12-16",
+      "time": "175830",
+      "title": "公告本公司新任永續長",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2331"
+    },
+    {
+      "code": "7765",
+      "company": "中華資安",
+      "date": "2026-12-16",
+      "time": "175739",
+      "title": "本公司審計委員會、薪資報酬暨提名委員會及\r\n永續發展委員會委員任期屆滿",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7765"
+    },
+    {
+      "code": "7765",
+      "company": "中華資安",
+      "date": "2026-12-16",
+      "time": "175652",
+      "title": "本公司向關係人取得使用權資產（租賃內容變更）",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7765"
+    },
+    {
+      "code": "2923",
+      "company": "鼎固-KY",
+      "date": "2026-12-16",
+      "time": "175619",
+      "title": "代子公司鼎固置業股份有限公司公告從事衍生性商品交易\r\n達所訂個別契約損失金額上限",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2923"
+    },
+    {
+      "code": "7765",
+      "company": "中華資安",
+      "date": "2026-12-16",
+      "time": "175550",
+      "title": "本公司向關係人取得使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7765"
+    },
+    {
+      "code": "2331",
+      "company": "精英",
+      "date": "2026-12-16",
+      "time": "175354",
+      "title": "公告本公司「永續發展委員會」更名為「永續發展暨提名\r\n委員會」暨召集人異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2331"
+    },
+    {
+      "code": "2317",
+      "company": "鴻海",
+      "date": "2026-12-16",
+      "time": "175333",
+      "title": "代子公司亞灣超算股份有限公司公告取得算力叢集及相關設備",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2317"
+    },
+    {
+      "code": "7765",
+      "company": "中華資安",
+      "date": "2026-12-16",
+      "time": "175312",
+      "title": "本公司董事會推選董事長",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7765"
+    },
+    {
+      "code": "2884",
+      "company": "玉山金",
+      "date": "2026-12-16",
+      "time": "174955",
+      "title": "玉山金控代子公司玉山證券公告向玉山銀行取得使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2884"
+    },
+    {
+      "code": "8476",
+      "company": "台境*",
+      "date": "2026-12-16",
+      "time": "174514",
+      "title": "公告本公司董事會決議買回庫藏股(更正預定買回之期間)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8476"
+    },
+    {
+      "code": "6257",
+      "company": "矽格",
+      "date": "2026-12-16",
+      "time": "174250",
+      "title": "代子公司聯測股份有限公司公告董事開會決議參與現金增資",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6257"
+    },
+    {
+      "code": "2881",
+      "company": "富邦金",
+      "date": "2026-12-16",
+      "time": "174128",
+      "title": "富邦金控代富邦財險公告福建省分公司取得使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2881"
+    },
+    {
+      "code": "2834",
+      "company": "臺企銀",
+      "date": "2026-12-16",
+      "time": "174108",
+      "title": "公告本公司董事會決議通過擬於116年度捐贈「臺灣中小企業\r\n銀行股份有限公司企業工會」之預算案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2834"
+    },
+    {
+      "code": "6257",
+      "company": "矽格",
+      "date": "2026-12-16",
+      "time": "173942",
+      "title": "代子公司聯測股份有限公司公告現金增資發行新股",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6257"
+    },
+    {
+      "code": "2834",
+      "company": "臺企銀",
+      "date": "2026-12-16",
+      "time": "173940",
+      "title": "公告本公司董事會通過辦理116年度應分攤捐助\r\n財團法人中小企業信用保證基金款項",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2834"
+    },
+    {
+      "code": "2323",
+      "company": "中環",
+      "date": "2026-12-16",
+      "time": "173928",
+      "title": "公告本公司處分有價證券",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2323"
+    },
+    {
+      "code": "6257",
+      "company": "矽格",
+      "date": "2026-12-16",
+      "time": "173821",
+      "title": "代子公司矽格聯測股份有限公司公告現金增資發行新股",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6257"
+    },
+    {
+      "code": "6257",
+      "company": "矽格",
+      "date": "2026-12-16",
+      "time": "173652",
+      "title": "代子公司矽格聯測股份有限公司公告\r\n116年度預算案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6257"
+    },
+    {
+      "code": "1504",
+      "company": "東元",
+      "date": "2026-12-16",
+      "time": "173153",
+      "title": "公告本公司發言人、代理發言人、公司治理主管異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1504"
+    },
+    {
+      "code": "2706",
+      "company": "第一店",
+      "date": "2026-12-16",
+      "time": "172905",
+      "title": "公告本公司將於民國115年12月17日召開法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2706"
+    },
+    {
+      "code": "3167",
+      "company": "大量",
+      "date": "2026-12-16",
+      "time": "172802",
+      "title": "本公司受邀參加凱基證券法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3167"
+    },
+    {
+      "code": "2887",
+      "company": "台新新光金",
+      "date": "2026-12-16",
+      "time": "172410",
+      "title": "本公司代子公司新光銀行公告擬處分授信資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2887"
+    },
+    {
+      "code": "2515",
+      "company": "中工",
+      "date": "2026-12-16",
+      "time": "172215",
+      "title": "代子公司喜滿客國際商務管理顧問股份有限公司公告取得使用權資產(監察人承認日期)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2515"
+    },
+    {
+      "code": "6754",
+      "company": "匯僑設計",
+      "date": "2026-12-16",
+      "time": "172052",
+      "title": "公告本公司董事會通過解除總經理競業禁止之限制",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6754"
+    },
+    {
+      "code": "8466",
+      "company": "美吉吉-KY",
+      "date": "2026-12-16",
+      "time": "171947",
+      "title": "公告董事會決議召開116年第一次股東臨時會相關事宜\n(更正其他敘明事項)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8466"
+    },
+    {
+      "code": "6754",
+      "company": "匯僑設計",
+      "date": "2026-12-16",
+      "time": "171913",
+      "title": "代子公司匯僑設計興業股份有限公司依「公開發行公司資金\r\n貸與及背書保證處理準則」第二十二條第一項第三款公告",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6754"
+    },
+    {
+      "code": "6754",
+      "company": "匯僑設計",
+      "date": "2026-12-16",
+      "time": "171627",
+      "title": "公告本公司設置永續發展暨提名委員會及委任委員",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6754"
+    },
+    {
+      "code": "2537",
+      "company": "聯上發",
+      "date": "2026-12-16",
+      "time": "171626",
+      "title": "本公司受邀參加元大證券舉辦之線上產業座談會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2537"
+    },
+    {
+      "code": "3011",
+      "company": "今皓",
+      "date": "2026-12-16",
+      "time": "171551",
+      "title": "公告本公司收回已發行之限制員工權利新股註銷\r\n減資變更登記完成",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3011"
+    },
+    {
+      "code": "6754",
+      "company": "匯僑設計",
+      "date": "2026-12-16",
+      "time": "171444",
+      "title": "公告本公司董事會通過經理人晉升暨兼任永續長案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6754"
+    },
+    {
+      "code": "6921",
+      "company": "嘉雨思-創",
+      "date": "2026-12-16",
+      "time": "171251",
+      "title": "本公司受邀參加證交所舉辦之創新板公司法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6921"
+    },
+    {
+      "code": "6589",
+      "company": "台康生技",
+      "date": "2026-12-16",
+      "time": "170923",
+      "title": "本公司受邀參加元大證券舉辦之法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6589"
+    },
+    {
+      "code": "6141",
+      "company": "柏承",
+      "date": "2026-12-16",
+      "time": "170916",
+      "title": "代子公司柏承科技(昆山)股份有限公司公告新任監察人",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6141"
+    },
+    {
+      "code": "6141",
+      "company": "柏承",
+      "date": "2026-12-16",
+      "time": "170850",
+      "title": "代子公司柏承科技(昆山)股份有限公司公告\r\n115年第二次臨時股東會重要決議事項",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6141"
+    },
+    {
+      "code": "2330",
+      "company": "台積電",
+      "date": "2026-12-16",
+      "time": "170740",
+      "title": "本公司代重要子公司TSMC Arizona Corporation\r\n公告股東常會重要決議",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2330"
+    },
+    {
+      "code": "5215",
+      "company": "科嘉-KY",
+      "date": "2026-12-16",
+      "time": "170701",
+      "title": "代子公司蘇州嘉吉/科德/嘉財/艾普來/百宏/嘉皇/嘉駿 \r\n公告一年內累積取得同一有價證券達實收資本額20%",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5215"
+    },
+    {
+      "code": "5215",
+      "company": "科嘉-KY",
+      "date": "2026-12-16",
+      "time": "170648",
+      "title": "代子公司蘇州嘉吉/科德/嘉財/艾普來/百宏/嘉皇/嘉駿 \r\n公告一年內累積處分同一有價證券達實收資本額20%",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5215"
+    },
+    {
+      "code": "2903",
+      "company": "遠百",
+      "date": "2026-12-16",
+      "time": "170630",
+      "title": "遠東百貨(股)公司代太平洋崇光百貨(股)公司公告達『公開發行\r\n公司資金貸與及背書保證處理準則』第25條第一項第四款之規定",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2903"
+    },
+    {
+      "code": "9941",
+      "company": "裕融",
+      "date": "2026-12-16",
+      "time": "170431",
+      "title": "代重要子公司新鑫(股)公司公告董事會決議發行\r\n有擔保普通公司債",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9941"
+    },
+    {
+      "code": "9941",
+      "company": "裕融",
+      "date": "2026-12-16",
+      "time": "170245",
+      "title": "代重要子公司新鑫(股)公司公告董事會決議發行\r\n無擔保普通公司債",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9941"
+    },
+    {
+      "code": "6887",
+      "company": "寶綠特-KY",
+      "date": "2026-12-16",
+      "time": "170157",
+      "title": "代子公司寶綠特資源再生科技(股)公告會計主管異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6887"
+    },
+    {
+      "code": "6887",
+      "company": "寶綠特-KY",
+      "date": "2026-12-16",
+      "time": "170143",
+      "title": "公告本公司財務長異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6887"
+    },
+    {
+      "code": "6887",
+      "company": "寶綠特-KY",
+      "date": "2026-12-16",
+      "time": "170126",
+      "title": "公告本公司會計主管及公司治理主管異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6887"
+    },
+    {
+      "code": "2379",
+      "company": "瑞昱",
+      "date": "2026-12-16",
+      "time": "170117",
+      "title": "本公司董事長決定限制員工權利新股之增資基準日",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2379"
+    },
+    {
+      "code": "5222",
+      "company": "全訊",
+      "date": "2026-12-16",
+      "time": "165814",
+      "title": "公告本公司一年內累積處分同一有價證券達實收資本額20%",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5222"
+    },
+    {
+      "code": "1216",
+      "company": "統一",
+      "date": "2026-12-16",
+      "time": "165413",
+      "title": "代重要子公司Cayman President Holdings LTD.公告\r\n董事會決議發放股利",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1216"
+    },
+    {
+      "code": "1216",
+      "company": "統一",
+      "date": "2026-12-16",
+      "time": "165115",
+      "title": "代子公司信統企業股份有限公司公告取得使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1216"
+    },
+    {
+      "code": "7795",
+      "company": "長廣",
+      "date": "2026-12-16",
+      "time": "165112",
+      "title": "(補充公告)代重要子公司日本Nikko-Materials Co., Ltd.公告\r\n自地委建廠房總預算增加案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7795"
+    },
+    {
+      "code": "1449",
+      "company": "佳和",
+      "date": "2026-12-16",
+      "time": "164828",
+      "title": "公告本公司召開法說會相關訊息",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1449"
+    },
+    {
+      "code": "4555",
+      "company": "氣立",
+      "date": "2026-12-16",
+      "time": "164509",
+      "title": "代子公司上海氣立可氣動設備有限公司公告董事會\r\n決議盈餘分配",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4555"
+    },
+    {
+      "code": "6901",
+      "company": "鑽石投資",
+      "date": "2026-12-16",
+      "time": "164450",
+      "title": "公告本公司舉辦115年第四季線上法說會事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6901"
+    },
+    {
+      "code": "9941",
+      "company": "裕融",
+      "date": "2026-12-16",
+      "time": "164417",
+      "title": "代重要子公司新鑫股份有限公司公告向關係人取得不動產使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9941"
+    },
+    {
+      "code": "1503",
+      "company": "士電",
+      "date": "2026-12-16",
+      "time": "164207",
+      "title": "代重要子公司英屬維爾京群島商士林電機國際投資股份有限公司\r\n公告董事會決議盈餘分配案由",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1503"
+    },
+    {
+      "code": "3229",
+      "company": "晟鈦",
+      "date": "2026-12-16",
+      "time": "164027",
+      "title": "公告本公司董事會通過「薪資報酬委員會」更名為\r\n「薪資報酬暨提名委員會」",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3229"
+    },
+    {
+      "code": "6464",
+      "company": "台數科",
+      "date": "2026-12-16",
+      "time": "164022",
+      "title": "代重要子公司大屯有線電視股份有限公司公告\r\n115年第一次股東臨時會重要決議事項",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6464"
+    },
+    {
+      "code": "2538",
+      "company": "基泰",
+      "date": "2026-12-16",
+      "time": "163843",
+      "title": "公告本公司召開115年度法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2538"
+    },
+    {
+      "code": "2495",
+      "company": "普安",
+      "date": "2026-12-16",
+      "time": "163615",
+      "title": "公告本公司董事會決議事項",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2495"
+    },
+    {
+      "code": "3026",
+      "company": "禾伸堂",
+      "date": "2026-12-16",
+      "time": "163229",
+      "title": "本公司董事會決議設置永續長",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3026"
+    },
+    {
+      "code": "3026",
+      "company": "禾伸堂",
+      "date": "2026-12-16",
+      "time": "163156",
+      "title": "本公司董事會決議設置永續發展委員會暨委任第一屆永續發展\r\n委員會委員",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3026"
+    },
+    {
+      "code": "2881",
+      "company": "富邦金",
+      "date": "2026-12-16",
+      "time": "163141",
+      "title": "富邦金控代富邦人壽保險（香港）有限公司公告新任\r\n內部稽核主管",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2881"
+    },
+    {
+      "code": "2881",
+      "company": "富邦金",
+      "date": "2026-12-16",
+      "time": "162857",
+      "title": "富邦金控代富邦期貨股份有限公司公告監察人增派事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2881"
+    },
+    {
+      "code": "6164",
+      "company": "華興",
+      "date": "2026-12-16",
+      "time": "162706",
+      "title": "本公司於115/12/17召開法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6164"
+    },
+    {
+      "code": "6272",
+      "company": "驊陞",
+      "date": "2026-12-16",
+      "time": "162650",
+      "title": "代重要子公司江蘇驊盛車用電子股份有限公司公告董事辭職",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6272"
+    },
+    {
+      "code": "3231",
+      "company": "緯創",
+      "date": "2026-12-16",
+      "time": "162419",
+      "title": "代子公司Wiwynn Technology Corporation(WYMUS)公告\r\n向非關係人取得營業使用設備",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3231"
+    },
+    {
+      "code": "3231",
+      "company": "緯創",
+      "date": "2026-12-16",
+      "time": "162356",
+      "title": "代子公司Wiwynn Technology Corporation(WYMUS)公告進行建築物改良",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3231"
+    },
+    {
+      "code": "3037",
+      "company": "欣興",
+      "date": "2026-12-16",
+      "time": "162353",
+      "title": "本公司庫藏股買回達一定標準申報",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3037"
+    },
+    {
+      "code": "3231",
+      "company": "緯創",
+      "date": "2026-12-16",
+      "time": "162330",
+      "title": "代子公司Wiwynn Mexico, S.A. de C.V.(WYMX)公告\r\n取得二筆不動產使用權資產(調整租約租金及租期)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3231"
+    },
+    {
+      "code": "1303",
+      "company": "南亞",
+      "date": "2026-12-16",
+      "time": "162218",
+      "title": "公告本公司董事會決議發行無擔保普通公司債",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1303"
+    },
+    {
+      "code": "6128",
+      "company": "上福",
+      "date": "2026-12-16",
+      "time": "162103",
+      "title": "代重要子公司Katun Holdings, LP公告\r\n公告董事異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6128"
+    },
+    {
+      "code": "2838",
+      "company": "聯邦銀",
+      "date": "2026-12-16",
+      "time": "161951",
+      "title": "代子公司聯邦網通科技股份有限公司\r\n公告向勇軒股份有限公司取得不動產使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2838"
+    },
+    {
+      "code": "6669",
+      "company": "緯穎",
+      "date": "2026-12-16",
+      "time": "161935",
+      "title": "代&#12070;公司Wiwynn Technology Corporation公告向非關係人取得營業使用設備",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6669"
+    },
+    {
+      "code": "9941",
+      "company": "裕融",
+      "date": "2026-12-16",
+      "time": "161908",
+      "title": "代重要子公司裕富數位資融股份有限公司\r\n公告董事會代行股東臨時會重要決議事項",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9941"
+    },
+    {
+      "code": "6669",
+      "company": "緯穎",
+      "date": "2026-12-16",
+      "time": "161823",
+      "title": "代&#12070;公司Wiwynn Technology Corporation公告進行建築物改良",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6669"
+    },
+    {
+      "code": "8162",
+      "company": "微矽電子-創",
+      "date": "2026-12-16",
+      "time": "161745",
+      "title": "本公司受邀參加國票證券舉辦之法人座談會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8162"
+    },
+    {
+      "code": "2034",
+      "company": "允強",
+      "date": "2026-12-16",
+      "time": "161712",
+      "title": "代重要子公司YC INOX TR Celik Sanayi ve Ticaret A.S.\r\n公告2026年股東常會重要決議事項",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2034"
+    },
+    {
+      "code": "6669",
+      "company": "緯穎",
+      "date": "2026-12-16",
+      "time": "161650",
+      "title": "代子公司Wiwynn Mexico, S.A. de C.V.公告取得二筆不動產使用權資產\r\n(調整租約租金及租期)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6669"
+    },
+    {
+      "code": "6957",
+      "company": "裕慶-KY",
+      "date": "2026-12-16",
+      "time": "161642",
+      "title": "公告本公司召開重大訊息說明記者會內容",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6957"
+    },
+    {
+      "code": "1464",
+      "company": "得力",
+      "date": "2026-12-16",
+      "time": "161629",
+      "title": "代子公司浙江福發紡織有限公司\r\n公告董事會決議現金減資事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1464"
+    },
+    {
+      "code": "6658",
+      "company": "聯策",
+      "date": "2026-12-16",
+      "time": "161342",
+      "title": "公告本公司董事會通過解除經理人競業禁止限制",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6658"
+    },
+    {
+      "code": "1515",
+      "company": "力山",
+      "date": "2026-12-16",
+      "time": "161245",
+      "title": "公告本公司受邀參加115年12月17日元大證券舉辦線上法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1515"
+    },
+    {
+      "code": "6285",
+      "company": "啟碁",
+      "date": "2026-12-16",
+      "time": "161223",
+      "title": "董事會決議對啟碁越南子公司NEWEB VIETNAM CO., LTD.增資",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6285"
+    },
+    {
+      "code": "7855",
+      "company": "和運租車",
+      "date": "2026-12-16",
+      "time": "161101",
+      "title": "代子公司和雲行動服務股份有限公司公告董事長異動案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7855"
+    },
+    {
+      "code": "4938",
+      "company": "和碩",
+      "date": "2026-12-16",
+      "time": "161046",
+      "title": "本公司受邀參加國票綜合證券舉辦之法人座談會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4938"
+    },
+    {
+      "code": "6669",
+      "company": "緯穎",
+      "date": "2026-12-16",
+      "time": "161040",
+      "title": "公告本公司國內第一次無擔保轉換公司債申請延長募集期間\r\n三個月，業經金融監督管理委員會准予備查",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6669"
+    },
+    {
+      "code": "6128",
+      "company": "上福",
+      "date": "2026-12-16",
+      "time": "161024",
+      "title": "代重要子公司GPI CO. (SAMOA) LTD.公告\r\n終止資金貸與予Katun Corporation",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6128"
+    },
+    {
+      "code": "7855",
+      "company": "和運租車",
+      "date": "2026-12-16",
+      "time": "161004",
+      "title": "代子公司和雲行動服務股份有限公司公告法人董事及監察人\r\n代表人異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7855"
+    },
+    {
+      "code": "2308",
+      "company": "台達電",
+      "date": "2026-12-16",
+      "time": "160754",
+      "title": "本公司公告擬取得不動產使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2308"
+    },
+    {
+      "code": "6243",
+      "company": "迅杰",
+      "date": "2026-12-16",
+      "time": "160356",
+      "title": "公告本公司董事會決議發行第四次無擔保轉換公司債",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6243"
+    },
+    {
+      "code": "2520",
+      "company": "冠德",
+      "date": "2026-12-16",
+      "time": "160021",
+      "title": "代子公司環球購物中心公告與台灣捷爾東商業開發股份有\r\n限公司簽署備忘錄",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2520"
+    },
+    {
+      "code": "2883",
+      "company": "凱基金",
+      "date": "2026-12-16",
+      "time": "154134",
+      "title": "代子公司中華開發資本公告捐贈新臺幣壹佰壹拾玖萬元\r\n予財團法人凱基文化藝術基金會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2883"
+    },
+    {
+      "code": "2254",
+      "company": "巨鎧精密-創",
+      "date": "2026-12-16",
+      "time": "153913",
+      "title": "公告本公司稽核主管異動案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2254"
+    },
+    {
+      "code": "6949",
+      "company": "沛爾*-創",
+      "date": "2026-12-16",
+      "time": "153859",
+      "title": "公告本公司證券簡稱由「沛爾生醫*-創」變更為「沛爾*-創」",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6949"
+    },
+    {
+      "code": "4958",
+      "company": "臻鼎-KY",
+      "date": "2026-12-16",
+      "time": "153516",
+      "title": "係因本公司有價證券於集中交易市場達公布注意交易資訊標準，\r\n故公布相關財務業務等重大訊息，以利投資人區別瞭解",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4958"
+    },
+    {
+      "code": "8058",
+      "company": "耐特",
+      "date": "2026-12-16",
+      "time": "153308",
+      "title": "本公司股票即將終止興櫃交易並轉至臺灣證券交易所上市\r\n交易",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8058"
+    },
+    {
+      "code": "2430",
+      "company": "燦坤",
+      "date": "2026-12-16",
+      "time": "153056",
+      "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2430"
+    },
+    {
+      "code": "2542",
+      "company": "興富發",
+      "date": "2026-12-16",
+      "time": "152508",
+      "title": "公告本公司召開法人說明會事宜",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2542"
+    },
+    {
+      "code": "2207",
+      "company": "和泰車",
+      "date": "2026-12-16",
+      "time": "152334",
+      "title": "代&#12070;公司和泰聯網(股)公司公告處分和雲行動服務(股)公司股權",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2207"
+    },
+    {
+      "code": "2492",
+      "company": "華新科",
+      "date": "2026-12-16",
+      "time": "152141",
+      "title": "公告本公司受邀參加國泰證券舉辦之法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2492"
+    },
+    {
+      "code": "3711",
+      "company": "日月光投控",
+      "date": "2026-12-16",
+      "time": "151913",
+      "title": "代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3711"
+    },
+    {
+      "code": "3711",
+      "company": "日月光投控",
+      "date": "2026-12-16",
+      "time": "151825",
+      "title": "代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3711"
+    },
+    {
+      "code": "7855",
+      "company": "和運租車",
+      "date": "2026-12-16",
+      "time": "151701",
+      "title": "公告本公司取得和雲行動服務(股)公司股權案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7855"
+    },
+    {
+      "code": "1808",
+      "company": "潤隆",
+      "date": "2026-12-16",
+      "time": "151627",
+      "title": "本公司受邀參加統一證券舉辦之法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1808"
+    },
+    {
+      "code": "7855",
+      "company": "和運租車",
+      "date": "2026-12-16",
+      "time": "151600",
+      "title": "公告本公司向關係人取得不動產使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7855"
+    },
+    {
+      "code": "7855",
+      "company": "和運租車",
+      "date": "2026-12-16",
+      "time": "151537",
+      "title": "公告本公司向關係人取得不動產使用權資產(租賃範圍調整)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7855"
+    },
+    {
+      "code": "2723",
+      "company": "美食-KY",
+      "date": "2026-12-16",
+      "time": "151440",
+      "title": "更正上月份背書保證限額申報金額",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2723"
+    },
+    {
+      "code": "7855",
+      "company": "和運租車",
+      "date": "2026-12-16",
+      "time": "151319",
+      "title": "公告本公司向關係人取得出租資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7855"
+    },
+    {
+      "code": "2880",
+      "company": "華南金",
+      "date": "2026-12-16",
+      "time": "150924",
+      "title": "公告本公司代理發言人異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2880"
+    },
+    {
+      "code": "7780",
+      "company": "大研生醫*",
+      "date": "2026-12-16",
+      "time": "145905",
+      "title": "公告本公司受邀參加玉山證券舉辦之法說會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7780"
+    },
+    {
+      "code": "2449",
+      "company": "京元電子",
+      "date": "2026-12-16",
+      "time": "145448",
+      "title": "本公司董事會決議辦理現金增資發行新股",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2449"
+    },
+    {
+      "code": "2406",
+      "company": "國碩",
+      "date": "2026-12-16",
+      "time": "145209",
+      "title": "本公司受邀參加統一證券舉辦之線上法說會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2406"
+    },
+    {
+      "code": "1460",
+      "company": "宏遠",
+      "date": "2026-12-16",
+      "time": "145040",
+      "title": "代子公司宏遠美國有限公司Everest Textile USA,LLC\r\n公告新增資金貸與金額達新臺幣一千萬元以上且達該公開發行公司\r\n最近期財務報表淨值百分之二以上。",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1460"
+    },
+    {
+      "code": "2301",
+      "company": "光寶科",
+      "date": "2026-12-16",
+      "time": "144721",
+      "title": "本公司代子公司LITE-ON SINGAPORE PTE. LTD.\r\n公告現金股利除息基準日",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2301"
+    },
+    {
+      "code": "2301",
+      "company": "光寶科",
+      "date": "2026-12-16",
+      "time": "144446",
+      "title": "本公司代子公司LITE-ON SINGAPORE PTE. LTD.\r\n公告董事會決議發放股利",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2301"
+    },
+    {
+      "code": "4915",
+      "company": "致伸",
+      "date": "2026-12-16",
+      "time": "144313",
+      "title": "代子公司惠州迪芬尼聲學科技股份有限公司公告\r\n董事會決議召開股東會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4915"
+    },
+    {
+      "code": "2208",
+      "company": "台船",
+      "date": "2026-12-16",
+      "time": "144138",
+      "title": "115年台船公司法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2208"
+    },
+    {
+      "code": "4915",
+      "company": "致伸",
+      "date": "2026-12-16",
+      "time": "144123",
+      "title": "代子公司惠州迪芬尼聲學科技股份有限公司公告董事會決議\r\n擬發放現金股利",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4915"
+    },
+    {
+      "code": "6467",
+      "company": "泰合",
+      "date": "2026-12-16",
+      "time": "143823",
+      "title": "公告本公司受邀參加元大證券舉辦之線上法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6467"
+    },
+    {
+      "code": "1707",
+      "company": "葡萄王",
+      "date": "2026-12-16",
+      "time": "143123",
+      "title": "本公司受邀參加永豐金證券舉辦之線上法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1707"
+    },
+    {
+      "code": "6994",
+      "company": "富威電力",
+      "date": "2026-12-16",
+      "time": "142914",
+      "title": "公告本公司財務主管、會計主管異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6994"
+    },
+    {
+      "code": "2383",
+      "company": "台光電",
+      "date": "2026-12-16",
+      "time": "142415",
+      "title": "公告本公司取得不動產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2383"
+    },
+    {
+      "code": "9910",
+      "company": "豐泰",
+      "date": "2026-12-16",
+      "time": "141850",
+      "title": "本公司參加國泰證券舉辦之線上法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9910"
+    },
+    {
+      "code": "2034",
+      "company": "允強",
+      "date": "2026-12-16",
+      "time": "141705",
+      "title": "代重要子公司YC INOX TR Celik Sanayi ve Ticaret A.S.\r\n公告董事會決議召開2026年度股東常會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2034"
+    },
+    {
+      "code": "3266",
+      "company": "昇陽",
+      "date": "2026-12-16",
+      "time": "140925",
+      "title": "公告本公司受邀參加台新證券舉辦之法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3266"
+    },
+    {
+      "code": "2034",
+      "company": "允強",
+      "date": "2026-12-16",
+      "time": "140640",
+      "title": "代重要子公司YC INOX TR Celik Sanayi ve Ticaret A.S.\r\n公告董事會決議不發放2025年度股利",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2034"
+    },
+    {
+      "code": "5434",
+      "company": "崇越",
+      "date": "2026-12-16",
+      "time": "140613",
+      "title": "公告本公司調整115年現金增資認股基準日相關事宜\r\n(補充每股發行價格及調整與代收及專戶存儲價款行\r\n庫訂約日期)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5434"
+    },
+    {
+      "code": "8926",
+      "company": "台汽電",
+      "date": "2026-12-16",
+      "time": "135810",
+      "title": "本公司永續發展委員會審議通過設置永續長",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8926"
+    },
+    {
+      "code": "2412",
+      "company": "中華電",
+      "date": "2026-12-16",
+      "time": "135146",
+      "title": "代子公司宏華國際(股)公司公告向中華電信(股)公司處分使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2412"
+    },
+    {
+      "code": "2412",
+      "company": "中華電",
+      "date": "2026-12-16",
+      "time": "135048",
+      "title": "代子公司宏華國際(股)公司公告向中華電信(股)公司取得使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2412"
+    },
+    {
+      "code": "2855",
+      "company": "統一證",
+      "date": "2026-12-16",
+      "time": "135003",
+      "title": "(補充)代子公司統一證券投資信託(股)公司公告向統一綜合證券(股)公司\r\n取得使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2855"
+    },
+    {
+      "code": "2412",
+      "company": "中華電",
+      "date": "2026-12-16",
+      "time": "134912",
+      "title": "代子公司光世代建設開發(股)公司公告向中華電信(股)\r\n公司取得使用權資產",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2412"
+    },
+    {
+      "code": "9942",
+      "company": "茂順",
+      "date": "2026-12-16",
+      "time": "133807",
+      "title": "代重要子公司昆山茂順密封件工業有限公司公告\r\n董事會決議盈餘匯回案",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9942"
+    },
+    {
+      "code": "3017",
+      "company": "奇鋐",
+      "date": "2026-12-16",
+      "time": "133747",
+      "title": "代子公司AVC TECH. (VIETNAM) CO., LTD.公告取得土地使用權資產及建物",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3017"
+    },
+    {
+      "code": "7765",
+      "company": "中華資安",
+      "date": "2026-12-16",
+      "time": "133141",
+      "title": "本公司115年第一次股東臨時會決議解除董事競業行為之限制",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7765"
+    },
+    {
+      "code": "7765",
+      "company": "中華資安",
+      "date": "2026-12-16",
+      "time": "133106",
+      "title": "本公司115年第一次股東臨時會全面改選董事當選名單",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7765"
+    },
+    {
+      "code": "7765",
+      "company": "中華資安",
+      "date": "2026-12-16",
+      "time": "133031",
+      "title": "115年第一次股東臨時會通過重要決議事項",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7765"
+    },
+    {
+      "code": "2114",
+      "company": "鑫永銓",
+      "date": "2026-12-16",
+      "time": "132821",
+      "title": "公告本公司受邀參加德信綜合證券舉辦之法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2114"
+    },
+    {
+      "code": "2465",
+      "company": "麗臺",
+      "date": "2026-12-16",
+      "time": "121449",
+      "title": "澄清媒體報導",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2465"
+    },
+    {
+      "code": "3059",
+      "company": "華晶科",
+      "date": "2026-12-16",
+      "time": "111224",
+      "title": "澄清媒體報導",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3059"
+    },
+    {
+      "code": "1531",
+      "company": "高林股",
+      "date": "2026-12-16",
+      "time": "110847",
+      "title": "公告本公司受邀參加玉山證券舉辦之法說會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1531"
+    },
+    {
+      "code": "2313",
+      "company": "華通",
+      "date": "2026-12-16",
+      "time": "110320",
+      "title": "澄清媒體報導",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2313"
+    },
+    {
+      "code": "1104",
+      "company": "環泥",
+      "date": "2026-12-16",
+      "time": "104719",
+      "title": "澄清媒體報導",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1104"
+    },
+    {
+      "code": "4977",
+      "company": "眾達-KY",
+      "date": "2026-12-16",
+      "time": "103222",
+      "title": "代重要孫公司眾達光通科技(蘇州)有限公司公告\r\n董事會決議發放114年現金股利。",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4977"
+    },
+    {
+      "code": "6168",
+      "company": "宏齊",
+      "date": "2026-12-16",
+      "time": "101930",
+      "title": "本公司澄清媒體報導",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6168"
+    },
     {
       "code": "4127",
       "company": "天良",
@@ -116163,8 +117702,8 @@
   "sourceStats": [
     {
       "source": "TWSE Open Data",
-      "rows": 149,
-      "notices": 149,
+      "rows": 171,
+      "notices": 171,
       "ok": true
     },
     {
@@ -116180,7 +117719,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-15",
+      "date": "2026-12-14",
       "notices": 0,
       "ok": false
     },
@@ -116192,25 +117731,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-14",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-17",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-11",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-12",
+      "date": "2026-12-15",
       "notices": 0,
       "ok": false
     },
@@ -116222,7 +117749,19 @@
     },
     {
       "source": "MOPS 重大訊息",
+      "date": "2026-12-11",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
       "date": "2026-12-13",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-12",
       "notices": 0,
       "ok": false
     },
