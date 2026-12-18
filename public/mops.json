@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-18T21:45:35.076338+08:00",
+  "fetchedAt": "2026-12-19T02:40:34.258918+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
-  "historyFrom": "2025-12-18",
-  "historyTo": "2026-12-18",
+  "historyFrom": "2025-12-19",
+  "historyTo": "2026-12-19",
   "notices": [
     {
       "code": "6655",
@@ -120669,10 +120669,9 @@
     },
     {
       "source": "TPEx Open Data OTC",
-      "rows": 0,
-      "notices": 0,
-      "ok": false,
-      "error": "The read operation timed out"
+      "rows": 113,
+      "notices": 113,
+      "ok": true
     },
     {
       "source": "TPEx 官方市場重大訊息",
@@ -120681,19 +120680,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-15",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-16",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-18",
       "notices": 0,
       "ok": false
     },
@@ -120705,7 +120692,19 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-12",
+      "date": "2026-12-19",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-18",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-15",
       "notices": 0,
       "ok": false
     },
@@ -120717,7 +120716,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "notices": 0,
       "ok": false
     },
