@@ -1,10 +1,28 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-20T02:08:40.162701+08:00",
+  "fetchedAt": "2026-12-20T05:35:37.943025+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-20",
   "historyTo": "2026-12-20",
   "notices": [
+    {
+      "code": "2345",
+      "company": "智邦",
+      "date": "2026-12-19",
+      "time": "181847",
+      "title": "澄清12/19鉅亨網對本公司之報導",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2345"
+    },
+    {
+      "code": "3432",
+      "company": "台端",
+      "date": "2026-12-19",
+      "time": "104235",
+      "title": "依臺灣證券交易所股份有限公司臺證上一字第1121801204\r\n號函辦理",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3432"
+    },
     {
       "code": "4590",
       "company": "富田-創",
@@ -123237,8 +123255,8 @@
   "sourceStats": [
     {
       "source": "TWSE Open Data",
-      "rows": 199,
-      "notices": 199,
+      "rows": 2,
+      "notices": 2,
       "ok": true
     },
     {
@@ -123251,12 +123269,6 @@
       "source": "TPEx 官方市場重大訊息",
       "notices": 0,
       "ok": true
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-20",
-      "notices": 0,
-      "ok": false
     },
     {
       "source": "MOPS 重大訊息",
@@ -123278,6 +123290,18 @@
     },
     {
       "source": "MOPS 重大訊息",
+      "date": "2026-12-20",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-16",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
       "date": "2026-12-14",
       "notices": 0,
       "ok": false
@@ -123285,12 +123309,6 @@
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-13",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-16",
       "notices": 0,
       "ok": false
     },
