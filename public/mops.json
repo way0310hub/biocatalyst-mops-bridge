@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-20T19:50:00.992818+08:00",
+  "fetchedAt": "2026-12-21T00:57:40.037250+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
-  "historyFrom": "2025-12-20",
-  "historyTo": "2026-12-20",
+  "historyFrom": "2025-12-21",
+  "historyTo": "2026-12-21",
   "notices": [
     {
       "code": "6870",
@@ -123326,7 +123326,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-21",
       "notices": 0,
       "ok": false
     },
@@ -123338,7 +123344,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "notices": 0,
       "ok": false
     },
@@ -123350,25 +123356,19 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-15",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-16",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "notices": 0,
       "ok": false
     },
