@@ -1,10 +1,37 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-20T13:56:35.047428+08:00",
+  "fetchedAt": "2026-12-20T19:50:00.992818+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-20",
   "historyTo": "2026-12-20",
   "notices": [
+    {
+      "code": "6870",
+      "company": "騰雲",
+      "date": "2026-12-19",
+      "time": "70002",
+      "title": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」，\r\n公告期間：115年12月01日至116年02月28日。",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6870"
+    },
+    {
+      "code": "6474",
+      "company": "維夫拉克控股",
+      "date": "2026-12-19",
+      "time": "70002",
+      "title": "公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股\r\n股份有限公司」，公告期間：115年11月16日至116年2月15日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6474"
+    },
+    {
+      "code": "3489",
+      "company": "長耀地產",
+      "date": "2026-12-19",
+      "time": "70002",
+      "title": "公告本公司名稱由「森寶開發股份有限公司」更名為 \r\n「長耀地產投資股份有限公司」，公告期間：\r\n115年11月4日至116年2月3日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3489"
+    },
     {
       "code": "2345",
       "company": "智邦",
@@ -13,6 +40,33 @@
       "title": "澄清12/19鉅亨網對本公司之報導",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2345"
+    },
+    {
+      "code": "8444",
+      "company": "綠河-KY",
+      "date": "2026-12-19",
+      "time": "162623",
+      "title": "本公司受邀參加統一證券舉辦之線上法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8444"
+    },
+    {
+      "code": "3466",
+      "company": "德晉",
+      "date": "2026-12-19",
+      "time": "153812",
+      "title": "澄清媒體報導本公司遭美國商務部列入出口管制實體清單之事宜",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3466"
+    },
+    {
+      "code": "6968",
+      "company": "萬達寵物",
+      "date": "2026-12-19",
+      "time": "141305",
+      "title": "公告本公司財務主管任命案",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6968"
     },
     {
       "code": "3432",
@@ -123261,8 +123315,8 @@
     },
     {
       "source": "TPEx Open Data OTC",
-      "rows": 87,
-      "notices": 87,
+      "rows": 6,
+      "notices": 6,
       "ok": true
     },
     {
@@ -123272,7 +123326,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "notices": 0,
       "ok": false
     },
@@ -123284,13 +123338,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-19",
+      "date": "2026-12-17",
       "notices": 0,
       "ok": false
     },
