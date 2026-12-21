@@ -1,10 +1,73 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-21T04:30:51.170194+08:00",
+  "fetchedAt": "2026-12-21T08:14:49.479945+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-21",
   "historyTo": "2026-12-21",
   "notices": [
+    {
+      "code": "7827",
+      "company": "漢康-KY創",
+      "date": "2026-12-20",
+      "time": "220913",
+      "title": "代子公司FBD Biologics Limited公告，向中國大陸國家藥\r\n品監督管理局(NMPA)藥品審評中心(CDE)提出HCB101併用或不\r\n併用IN10018之第二期a(2a)臨床試驗申請(IND)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7827"
+    },
+    {
+      "code": "6589",
+      "company": "台康生技",
+      "date": "2026-12-20",
+      "time": "210935",
+      "title": "本公司授權夥伴Sandoz向美國FDA提交生物相似藥EG12014\r\n(trastuzumab biosimilar)150毫克凍晶注射劑藥證申覆審查",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6589"
+    },
+    {
+      "code": "7765",
+      "company": "中華資安",
+      "date": "2026-12-20",
+      "time": "210549",
+      "title": "本公司受邀參加元大證券舉辦之法人說明會",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7765"
+    },
+    {
+      "code": "4927",
+      "company": "泰鼎-KY",
+      "date": "2026-12-20",
+      "time": "180729",
+      "title": "代重要子公司 Apex Circuit (Thailand) Co., Ltd.\r\n公告一廠發生火災情形及因應措施",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4927"
+    },
+    {
+      "code": "1466",
+      "company": "聚隆",
+      "date": "2026-12-20",
+      "time": "180655",
+      "title": "公告本公司芳苑廠發生火災情形及因應措施說明",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1466"
+    },
+    {
+      "code": "2015",
+      "company": "豐興",
+      "date": "2026-12-20",
+      "time": "163730",
+      "title": "本公司網路資安事件說明",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2015"
+    },
+    {
+      "code": "2884",
+      "company": "玉山金",
+      "date": "2026-12-20",
+      "time": "145716",
+      "title": "玉山金控公告完成股份轉換案使玉山投信成為100%\r\n持股子公司",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2884"
+    },
     {
       "code": "6870",
       "company": "騰雲",
@@ -123309,8 +123372,8 @@
   "sourceStats": [
     {
       "source": "TWSE Open Data",
-      "rows": 2,
-      "notices": 2,
+      "rows": 7,
+      "notices": 7,
       "ok": true
     },
     {
@@ -123326,7 +123389,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-20",
+      "date": "2026-12-19",
       "notices": 0,
       "ok": false
     },
@@ -123338,7 +123401,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "notices": 0,
       "ok": false
     },
@@ -123350,25 +123413,25 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-15",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-16",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-17",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-14",
       "notices": 0,
       "ok": false
     },
