@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-22T11:43:06.751448+08:00",
+  "fetchedAt": "2026-12-22T19:04:25.204493+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-22",
   "historyTo": "2026-12-22",
@@ -124407,13 +124407,12 @@
       "rows": 0,
       "notices": 0,
       "ok": false,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "error": "HTTP Error 525: <none>"
     },
     {
       "source": "TPEx 官方市場重大訊息",
       "notices": 0,
-      "ok": false,
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "ok": true
     },
     {
       "source": "MOPS 重大訊息",
@@ -124429,25 +124428,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-21",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-19",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-18",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-17",
+      "date": "2026-12-21",
       "notices": 0,
       "ok": false
     },
@@ -124459,7 +124446,19 @@
     },
     {
       "source": "MOPS 重大訊息",
+      "date": "2026-12-17",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
       "date": "2026-12-16",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-18",
       "notices": 0,
       "ok": false
     },
