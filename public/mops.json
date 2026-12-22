@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-22T06:54:24.731810+08:00",
+  "fetchedAt": "2026-12-22T11:43:06.751448+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-22",
   "historyTo": "2026-12-22",
@@ -124404,14 +124404,16 @@
     },
     {
       "source": "TPEx Open Data OTC",
-      "rows": 3,
-      "notices": 3,
-      "ok": true
+      "rows": 0,
+      "notices": 0,
+      "ok": false,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "source": "TPEx 官方市場重大訊息",
       "notices": 0,
-      "ok": true
+      "ok": false,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "source": "MOPS 重大訊息",
@@ -124439,7 +124441,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "notices": 0,
       "ok": false
     },
@@ -124457,7 +124459,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-18",
+      "date": "2026-12-16",
       "notices": 0,
       "ok": false
     },
