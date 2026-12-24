@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-24T19:13:17.033228+08:00",
+  "fetchedAt": "2026-12-25T01:52:49.063945+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
-  "historyFrom": "2025-12-24",
-  "historyTo": "2026-12-24",
+  "historyFrom": "2025-12-25",
+  "historyTo": "2026-12-25",
   "notices": [
     {
       "code": "6474",
@@ -129226,24 +129226,6 @@
       "title": "代重要子公司Belite Bio, Inc公告完成現金增資(補充公告)",
       "source": "MOPS 歷史重大訊息（官方網頁查詢）",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6696"
-    },
-    {
-      "code": "6949",
-      "company": "沛爾生醫*-創",
-      "date": "2025-12-24",
-      "time": "18:14:35",
-      "title": "本公司114年現金增資股款催繳公告",
-      "source": "MOPS 歷史重大訊息（官方網頁查詢）",
-      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6949"
-    },
-    {
-      "code": "6949",
-      "company": "沛爾生醫*-創",
-      "date": "2025-12-24",
-      "time": "18:14:11",
-      "title": "公告本公司114年度現金增資全體董事放棄認購股數 達得認購股數二分之一以上，並洽特定人認購事宜",
-      "source": "MOPS 歷史重大訊息（官方網頁查詢）",
-      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6949"
     }
   ],
   "sourceStats": [
@@ -129266,13 +129248,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-22",
+      "date": "2026-12-25",
       "notices": 0,
       "ok": false
     },
@@ -129296,13 +129278,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-17",
+      "date": "2026-12-19",
       "notices": 0,
       "ok": false
     },
