@@ -1,10 +1,28 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-26T01:10:12.041518+08:00",
+  "fetchedAt": "2026-12-26T06:04:24.567129+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-26",
   "historyTo": "2026-12-26",
   "notices": [
+    {
+      "code": "6531",
+      "company": "愛普*",
+      "date": "2026-12-25",
+      "time": "91108",
+      "title": "公告本公司董事會決議取得有價證券",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6531"
+    },
+    {
+      "code": "4169",
+      "company": "泰宗",
+      "date": "2026-12-25",
+      "time": "101942",
+      "title": "代子公司TCM Life Science Inc.公告，向美國食品藥物\r\n管理局(FDA)提出U101之第三期臨床試驗申請(IND)",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4169"
+    },
     {
       "code": "6803",
       "company": "崑鼎",
@@ -131400,8 +131418,8 @@
   "sourceStats": [
     {
       "source": "TWSE Open Data",
-      "rows": 162,
-      "notices": 162,
+      "rows": 2,
+      "notices": 2,
       "ok": true
     },
     {
@@ -131417,25 +131435,41 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-25",
+      "date": "2026-12-24",
       "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-23",
-      "notices": 0,
-      "ok": false
+      "ok": false,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-26",
       "notices": 0,
+      "ok": false,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-23",
+      "notices": 0,
+      "ok": false,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-25",
+      "notices": 0,
+      "ok": false,
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-21",
+      "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-24",
+      "date": "2026-12-20",
       "notices": 0,
       "ok": false
     },
@@ -131448,18 +131482,6 @@
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-22",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-20",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-21",
       "notices": 0,
       "ok": false
     },
