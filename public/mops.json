@@ -1,10 +1,46 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-27T03:57:28.126881+08:00",
+  "fetchedAt": "2026-12-27T07:30:07.037184+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-27",
   "historyTo": "2026-12-27",
   "notices": [
+    {
+      "code": "3006",
+      "company": "晶豪科",
+      "date": "2026-12-26",
+      "time": "151842",
+      "title": "本公司網路資訊安全事件說明",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3006"
+    },
+    {
+      "code": "2731",
+      "company": "雄獅",
+      "date": "2026-12-26",
+      "time": "133116",
+      "title": "說明本公司資安事件之處理及因應",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2731"
+    },
+    {
+      "code": "2248",
+      "company": "華勝-KY",
+      "date": "2026-12-26",
+      "time": "111453",
+      "title": "公開發行公司或其子公司新增資金貸與金額\r\n達新臺幣一千萬元以上且達該公開發行公司\r\n最近期財務報表淨值百分之二以上者",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2248"
+    },
+    {
+      "code": "1590",
+      "company": "亞德客-KY",
+      "date": "2026-12-26",
+      "time": "103551",
+      "title": "代子公司亞德客(中國)有限公司公告處分人民幣計價之銀行可轉讓定期存單",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1590"
+    },
     {
       "code": "6531",
       "company": "愛普*",
@@ -131463,8 +131499,8 @@
   "sourceStats": [
     {
       "source": "TWSE Open Data",
-      "rows": 2,
-      "notices": 2,
+      "rows": 4,
+      "notices": 4,
       "ok": true
     },
     {
@@ -131477,12 +131513,6 @@
       "source": "TPEx 官方市場重大訊息",
       "notices": 0,
       "ok": true
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-25",
-      "notices": 0,
-      "ok": false
     },
     {
       "source": "MOPS 重大訊息",
@@ -131504,7 +131534,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-20",
+      "date": "2026-12-25",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-21",
       "notices": 0,
       "ok": false
     },
@@ -131516,7 +131552,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-21",
+      "date": "2026-12-20",
       "notices": 0,
       "ok": false
     },
