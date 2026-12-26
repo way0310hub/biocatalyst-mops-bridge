@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-26T10:31:04.698982+08:00",
+  "fetchedAt": "2026-12-26T17:29:42.526159+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-26",
   "historyTo": "2026-12-26",
@@ -13,6 +13,51 @@
       "title": "公告本公司董事會決議取得有價證券",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6531"
+    },
+    {
+      "code": "6870",
+      "company": "騰雲",
+      "date": "2026-12-25",
+      "time": "70004",
+      "title": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」，\r\n公告期間：115年12月01日至116年02月28日。",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6870"
+    },
+    {
+      "code": "6474",
+      "company": "維夫拉克控股",
+      "date": "2026-12-25",
+      "time": "70004",
+      "title": "公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股\r\n股份有限公司」，公告期間：115年11月16日至116年2月15日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6474"
+    },
+    {
+      "code": "3489",
+      "company": "長耀地產",
+      "date": "2026-12-25",
+      "time": "70004",
+      "title": "公告本公司名稱由「森寶開發股份有限公司」更名為 \r\n「長耀地產投資股份有限公司」，公告期間：\r\n115年11月4日至116年2月3日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3489"
+    },
+    {
+      "code": "4609",
+      "company": "唐鋒",
+      "date": "2026-12-25",
+      "time": "165544",
+      "title": "公告115年11月份自結合併財務報告之\r\n負債比率、流動比率及速動比率",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4609"
+    },
+    {
+      "code": "3548",
+      "company": "兆利",
+      "date": "2026-12-25",
+      "time": "161319",
+      "title": "代子公司福清茂利電子有限公司公告處分結構性存款商品",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3548"
     },
     {
       "code": "4169",
@@ -131424,8 +131469,8 @@
     },
     {
       "source": "TPEx Open Data OTC",
-      "rows": 79,
-      "notices": 79,
+      "rows": 5,
+      "notices": 5,
       "ok": true
     },
     {
@@ -131435,19 +131480,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-25",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-23",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-24",
       "notices": 0,
       "ok": false
     },
@@ -131459,13 +131492,19 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-19",
+      "date": "2026-12-25",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-20",
+      "date": "2026-12-24",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-22",
       "notices": 0,
       "ok": false
     },
@@ -131477,7 +131516,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-22",
+      "date": "2026-12-20",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-19",
       "notices": 0,
       "ok": false
     },
