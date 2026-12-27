@@ -1,10 +1,46 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-27T10:47:32.548703+08:00",
+  "fetchedAt": "2026-12-27T17:53:34.166907+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-27",
   "historyTo": "2026-12-27",
   "notices": [
+    {
+      "code": "6870",
+      "company": "騰雲",
+      "date": "2026-12-26",
+      "time": "70003",
+      "title": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」，\r\n公告期間：115年12月01日至116年02月28日。",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6870"
+    },
+    {
+      "code": "6474",
+      "company": "維夫拉克控股",
+      "date": "2026-12-26",
+      "time": "70003",
+      "title": "公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股\r\n股份有限公司」，公告期間：115年11月16日至116年2月15日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6474"
+    },
+    {
+      "code": "3489",
+      "company": "長耀地產",
+      "date": "2026-12-26",
+      "time": "70003",
+      "title": "公告本公司名稱由「森寶開發股份有限公司」更名為 \r\n「長耀地產投資股份有限公司」，公告期間：\r\n115年11月4日至116年2月3日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3489"
+    },
+    {
+      "code": "4924",
+      "company": "欣厚-KY",
+      "date": "2026-12-26",
+      "time": "171851",
+      "title": "本公司自辦之法人說明會，說明115年第三季營運成果",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4924"
+    },
     {
       "code": "3006",
       "company": "晶豪科",
@@ -131505,20 +131541,14 @@
     },
     {
       "source": "TPEx Open Data OTC",
-      "rows": 5,
-      "notices": 5,
+      "rows": 4,
+      "notices": 4,
       "ok": true
     },
     {
       "source": "TPEx 官方市場重大訊息",
       "notices": 0,
       "ok": true
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-24",
-      "notices": 0,
-      "ok": false
     },
     {
       "source": "MOPS 重大訊息",
@@ -131540,7 +131570,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-21",
+      "date": "2026-12-24",
       "notices": 0,
       "ok": false
     },
@@ -131553,6 +131583,12 @@
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-20",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-21",
       "notices": 0,
       "ok": false
     },
