@@ -1,10 +1,46 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-28T05:16:11.741820+08:00",
+  "fetchedAt": "2026-12-28T09:29:33.256753+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2025-12-28",
   "historyTo": "2026-12-28",
   "notices": [
+    {
+      "code": "3432",
+      "company": "台端",
+      "date": "2026-12-27",
+      "time": "223038",
+      "title": "依臺灣證券交易所股份有限公司臺證上一字第1121801204\r\n號函辦理",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3432"
+    },
+    {
+      "code": "3037",
+      "company": "欣興",
+      "date": "2026-12-27",
+      "time": "211344",
+      "title": "(補充115/10/13公告)本公司收到桃園市政府勞動檢查處\r\n准予復工通知函",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3037"
+    },
+    {
+      "code": "1522",
+      "company": "堤維西",
+      "date": "2026-12-27",
+      "time": "200902",
+      "title": "公告本公司及子公司Beste Motor Co., Ltd.與\r\nVarrocCorp Holding BV 及Varroc Engineering Limited\r\n就過渡管理協議仲裁案及股東協議仲裁費用達成和解",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1522"
+    },
+    {
+      "code": "6873",
+      "company": "泓德能源",
+      "date": "2026-12-27",
+      "time": "111936",
+      "title": "公告本公司法人董事改派代表人",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6873"
+    },
     {
       "code": "6870",
       "company": "騰雲",
@@ -131558,12 +131594,6 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-28",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-27",
       "notices": 0,
       "ok": false
@@ -131571,6 +131601,12 @@
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-26",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-28",
       "notices": 0,
       "ok": false
     },
@@ -131588,13 +131624,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-23",
+      "date": "2026-12-21",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "notices": 0,
       "ok": false
     },
