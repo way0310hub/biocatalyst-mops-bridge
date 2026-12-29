@@ -1,10 +1,64 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-29T18:31:51.304404+08:00",
+  "fetchedAt": "2026-12-30T02:35:06.918533+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
-  "historyFrom": "2025-12-29",
-  "historyTo": "2026-12-29",
+  "historyFrom": "2025-12-30",
+  "historyTo": "2026-12-30",
   "notices": [
+    {
+      "code": "6733",
+      "company": "博晟生醫",
+      "date": "2026-12-28",
+      "time": "84728",
+      "title": "本公司董事會通過產品愛膝康(RevoCart)\r\n美國開發及商業化授權案\r\n(補充說明授權款項收取方式)",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6733"
+    },
+    {
+      "code": "8941",
+      "company": "關中",
+      "date": "2026-12-28",
+      "time": "82158",
+      "title": "公告本公司受邀參加宏遠證券舉辦之線上法說會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8941"
+    },
+    {
+      "code": "6870",
+      "company": "騰雲*",
+      "date": "2026-12-28",
+      "time": "70003",
+      "title": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」，\r\n公告期間：115年12月01日至116年02月28日。",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6870"
+    },
+    {
+      "code": "6474",
+      "company": "維夫拉克控股",
+      "date": "2026-12-28",
+      "time": "70003",
+      "title": "公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股\r\n股份有限公司」，公告期間：115年11月16日至116年2月15日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6474"
+    },
+    {
+      "code": "3489",
+      "company": "長耀地產",
+      "date": "2026-12-28",
+      "time": "70003",
+      "title": "公告本公司名稱由「森寶開發股份有限公司」更名為 \r\n「長耀地產投資股份有限公司」，公告期間：\r\n115年11月4日至116年2月3日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3489"
+    },
+    {
+      "code": "6945",
+      "company": "圓祥生技",
+      "date": "2026-12-28",
+      "time": "63949",
+      "title": "本公司接獲授權合作公司信達生物製藥(蘇州)有限公司通知，\r\n其就依莫芙普-α 提出之新藥上市許可申請已獲中國國家藥品監督\r\n管理局(NMPA)正式受理",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6945"
+    },
     {
       "code": "2344",
       "company": "華邦電",
@@ -22,6 +76,24 @@
       "title": "公告本公司參與認購燁聯鋼鐵(股)公司私募普通股",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2023"
+    },
+    {
+      "code": "4304",
+      "company": "勝昱",
+      "date": "2026-12-28",
+      "time": "194917",
+      "title": "公告本公司法人董事代表人變動",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4304"
+    },
+    {
+      "code": "4304",
+      "company": "勝昱",
+      "date": "2026-12-28",
+      "time": "194742",
+      "title": "公告本公司115年第一次股東臨時會流會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4304"
     },
     {
       "code": "2023",
@@ -51,6 +123,24 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7749"
     },
     {
+      "code": "5903",
+      "company": "全家",
+      "date": "2026-12-28",
+      "time": "192550",
+      "title": "代重要子公司全台物流(股)公司公告董事會\r\n(代行股東會職權)通過解除新任董事競業限制案",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5903"
+    },
+    {
+      "code": "5903",
+      "company": "全家",
+      "date": "2026-12-28",
+      "time": "192512",
+      "title": "代重要子公司全台物流(股)公司公告推選董事長",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5903"
+    },
+    {
       "code": "5880",
       "company": "合庫金",
       "date": "2026-12-28",
@@ -69,6 +159,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5880"
     },
     {
+      "code": "5903",
+      "company": "全家",
+      "date": "2026-12-28",
+      "time": "192431",
+      "title": "代重要子公司全台物流(股)公司公告法人股東重新\r\n指派董監事",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5903"
+    },
+    {
       "code": "5880",
       "company": "合庫金",
       "date": "2026-12-28",
@@ -76,6 +175,15 @@
       "title": "代子公司合作金庫商業銀行公告董事會決議通過\r\n增加「寶通大樓都市更新案」營造工程預算",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5880"
+    },
+    {
+      "code": "5903",
+      "company": "全家",
+      "date": "2026-12-28",
+      "time": "192347",
+      "title": "代重要子公司全台物流(股)公司公告董事會\r\n(代行股東會職權)重要決議事項",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5903"
     },
     {
       "code": "5880",
@@ -87,6 +195,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5880"
     },
     {
+      "code": "5903",
+      "company": "全家",
+      "date": "2026-12-28",
+      "time": "192307",
+      "title": "代子公司日翊文化行銷股份有限公司公告取得不動產使用權資產",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5903"
+    },
+    {
       "code": "5880",
       "company": "合庫金",
       "date": "2026-12-28",
@@ -94,6 +211,15 @@
       "title": "公告本公司代理發言人異動",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5880"
+    },
+    {
+      "code": "5903",
+      "company": "全家",
+      "date": "2026-12-28",
+      "time": "192230",
+      "title": "代重要子公司全台物流股份有限公司公告取得不動產使用權資產",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5903"
     },
     {
       "code": "5880",
@@ -105,6 +231,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5880"
     },
     {
+      "code": "4743",
+      "company": "合一",
+      "date": "2026-12-28",
+      "time": "190605",
+      "title": "公告本公司到手香萃取物取得台灣「到手香萃取物及其製備方法」\r\n發明專利",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4743"
+    },
+    {
       "code": "2945",
       "company": "三商家購",
       "date": "2026-12-28",
@@ -112,6 +247,15 @@
       "title": "說明本公司及子公司資訊安全事件",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2945"
+    },
+    {
+      "code": "7744",
+      "company": "崴寶",
+      "date": "2026-12-28",
+      "time": "190212",
+      "title": "本公司依公開發行公司資金貸與及背書保證處理準則\r\n第二十二條第一項第三款規定公告",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7744"
     },
     {
       "code": "2801",
@@ -159,6 +303,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5522"
     },
     {
+      "code": "3252",
+      "company": "海灣",
+      "date": "2026-12-28",
+      "time": "184659",
+      "title": "公告本公司接獲最高法院民事裁定，鄭金鴻所提抗告遭駁回",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3252"
+    },
+    {
       "code": "4958",
       "company": "臻鼎-KY",
       "date": "2026-12-28",
@@ -184,6 +337,15 @@
       "title": "公告本公司取得有價證券",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2323"
+    },
+    {
+      "code": "3303",
+      "company": "岱稜",
+      "date": "2026-12-28",
+      "time": "183227",
+      "title": "公告本公司依公開發行公司資金貸與及背書保證處理準則第22條\r\n第1項第3款規定辦理公告",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3303"
     },
     {
       "code": "9940",
@@ -276,6 +438,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2603"
     },
     {
+      "code": "6971",
+      "company": "惠民實業",
+      "date": "2026-12-28",
+      "time": "175203",
+      "title": "代子公司公告違反空氣污染防制法裁處罰鍰新台幣312萬元",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6971"
+    },
+    {
       "code": "3045",
       "company": "台灣大",
       "date": "2026-12-28",
@@ -330,6 +501,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2607"
     },
     {
+      "code": "8436",
+      "company": "大江",
+      "date": "2026-12-28",
+      "time": "174327",
+      "title": "本公司受邀參加凱基證券舉辦之法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8436"
+    },
+    {
       "code": "2607",
       "company": "榮運",
       "date": "2026-12-28",
@@ -337,6 +517,15 @@
       "title": "公告本公司董事會通過捐贈事宜",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2607"
+    },
+    {
+      "code": "4413",
+      "company": "飛寶企業",
+      "date": "2026-12-28",
+      "time": "174308",
+      "title": "公告本公司接獲臺灣高等法院就投保中心提起之民事損害\r\n賠償訴訟更二審判決",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4413"
     },
     {
       "code": "2603",
@@ -391,6 +580,15 @@
       "title": "公告本公司發言人異動",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2603"
+    },
+    {
+      "code": "6198",
+      "company": "瑞築",
+      "date": "2026-12-28",
+      "time": "173928",
+      "title": "瑞築受邀參加台新證券舉辦之線上法說會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6198"
     },
     {
       "code": "5284",
@@ -483,6 +681,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2610"
     },
     {
+      "code": "8109",
+      "company": "博大",
+      "date": "2026-12-28",
+      "time": "171751",
+      "title": "公告本公司代理發言人及財務主管異動",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8109"
+    },
+    {
       "code": "3593",
       "company": "力銘",
       "date": "2026-12-28",
@@ -535,6 +742,15 @@
       "title": "代子公司慶越責任有限公司公告取得土地使用權資產案(補充公告)",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9935"
+    },
+    {
+      "code": "6599",
+      "company": "普達系統",
+      "date": "2026-12-28",
+      "time": "171423",
+      "title": "公告本公司洽定上櫃買賣開始日並自同日起終止興櫃買賣",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6599"
     },
     {
       "code": "2362",
@@ -600,6 +816,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2408"
     },
     {
+      "code": "6721",
+      "company": "信實",
+      "date": "2026-12-28",
+      "time": "170606",
+      "title": "公告本公司將於115年12月29日舉行法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6721"
+    },
+    {
       "code": "2308",
       "company": "台達電",
       "date": "2026-12-28",
@@ -652,6 +877,15 @@
       "title": "本公司代子公司Delta International Holding Limited\r\nB.V.公告決議召集115年股東臨時會",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2308"
+    },
+    {
+      "code": "3523",
+      "company": "迎輝",
+      "date": "2026-12-28",
+      "time": "170142",
+      "title": "公告本公司115年11月份自結合併財務報告之公告流動比率、\r\n速動比率及負債比率",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3523"
     },
     {
       "code": "1439",
@@ -816,6 +1050,51 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4943"
     },
     {
+      "code": "5536",
+      "company": "聖暉*",
+      "date": "2026-12-28",
+      "time": "164013",
+      "title": "依公開發行公司資金貸與及背書保證處理準則第二十五條第一項\r\n第四款規定公告本公司及子公司背書保證事項",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5536"
+    },
+    {
+      "code": "6590",
+      "company": "普鴻",
+      "date": "2026-12-28",
+      "time": "163957",
+      "title": "本公司受邀參加富邦證券舉辦之法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6590"
+    },
+    {
+      "code": "5536",
+      "company": "聖暉*",
+      "date": "2026-12-28",
+      "time": "163909",
+      "title": "依公開發行公司資金貸與及背書保證處理準則第二十二條\r\n第一項第三款規定公告本公司及子公司資金貸與他人事項",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5536"
+    },
+    {
+      "code": "7881",
+      "company": "科明",
+      "date": "2026-12-28",
+      "time": "163858",
+      "title": "公告本公司洽定上櫃買賣開始日並自同日起終止興櫃買賣",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7881"
+    },
+    {
+      "code": "5202",
+      "company": "力新",
+      "date": "2026-12-28",
+      "time": "163746",
+      "title": "公告本公司將於115年12月29日召開法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5202"
+    },
+    {
       "code": "2368",
       "company": "金像電",
       "date": "2026-12-28",
@@ -832,6 +1111,42 @@
       "title": "代子公司SSHF公告董事會決議股利分配",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4148"
+    },
+    {
+      "code": "3630",
+      "company": "新鉅科",
+      "date": "2026-12-28",
+      "time": "163424",
+      "title": "公告本公司訂於115年12月29日召開法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3630"
+    },
+    {
+      "code": "3540",
+      "company": "曜越",
+      "date": "2026-12-28",
+      "time": "163410",
+      "title": "公告本公司115年第一次股東臨時會重要決議事項",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3540"
+    },
+    {
+      "code": "4139",
+      "company": "馬光-KY",
+      "date": "2026-12-28",
+      "time": "163005",
+      "title": "公告更正本公司114年度永續報告書第33頁",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4139"
+    },
+    {
+      "code": "5530",
+      "company": "龍巖",
+      "date": "2026-12-28",
+      "time": "162612",
+      "title": "公告本公司向關係人取得不動產使用權資產",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5530"
     },
     {
       "code": "6605",
@@ -978,6 +1293,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8105"
     },
     {
+      "code": "5351",
+      "company": "鈺創",
+      "date": "2026-12-28",
+      "time": "160119",
+      "title": "公告本公司買回股份之金額達新台幣三億元以上",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5351"
+    },
+    {
       "code": "5608",
       "company": "四維航",
       "date": "2026-12-28",
@@ -1032,6 +1356,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2439"
     },
     {
+      "code": "4147",
+      "company": "中裕",
+      "date": "2026-12-28",
+      "time": "155501",
+      "title": "中裕新藥公布TMB-365/TMB-380臨床2b期中觀察結果，持\r\n續推進長效HIV維持療法。初步療效結果為 >=95% 無病毒學\r\n失敗，持續追蹤病毒抑制、安全性及治療耐受性",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4147"
+    },
+    {
       "code": "7843",
       "company": "英柏得",
       "date": "2026-12-28",
@@ -1068,6 +1401,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7689"
     },
     {
+      "code": "9960",
+      "company": "邁達康",
+      "date": "2026-12-28",
+      "time": "154208",
+      "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9960"
+    },
+    {
       "code": "6142",
       "company": "友勁",
       "date": "2026-12-28",
@@ -1093,6 +1435,15 @@
       "title": "公告本公司本次買回庫藏股達新台幣三億元以上",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2301"
+    },
+    {
+      "code": "9960",
+      "company": "邁達康",
+      "date": "2026-12-28",
+      "time": "153436",
+      "title": "更正115年10月關係人交易申報明細資料",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=9960"
     },
     {
       "code": "2498",
@@ -1149,6 +1500,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2612"
     },
     {
+      "code": "8234",
+      "company": "新漢",
+      "date": "2026-12-28",
+      "time": "152005",
+      "title": "本公司有價證券近期多次達公布注意交易資訊標準，\r\n故公告相關訊息，以利投資人區別瞭解",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8234"
+    },
+    {
       "code": "2612",
       "company": "中航",
       "date": "2026-12-28",
@@ -1156,6 +1516,15 @@
       "title": "代子公司Chinese Maritime Transport (UK) Limited\r\n公告取得有價證券達三億元",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2612"
+    },
+    {
+      "code": "3306",
+      "company": "鼎天",
+      "date": "2026-12-28",
+      "time": "151819",
+      "title": "公告本公司財務主管、會計主管及公司治理主管任免案",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3306"
     },
     {
       "code": "6937",
@@ -1185,6 +1554,24 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5531"
     },
     {
+      "code": "3520",
+      "company": "華盈",
+      "date": "2026-12-28",
+      "time": "151429",
+      "title": "華盈向關係人國智電子取得辦公室使用權資產",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3520"
+    },
+    {
+      "code": "5328",
+      "company": "華容",
+      "date": "2026-12-28",
+      "time": "151118",
+      "title": "本公司受邀參加福邦證券舉辦之線上法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5328"
+    },
+    {
       "code": "6272",
       "company": "驊陞",
       "date": "2026-12-28",
@@ -1201,6 +1588,15 @@
       "title": "公告本公司上市掛牌首五個營業日穩定價格操作結果",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=7901"
+    },
+    {
+      "code": "4416",
+      "company": "三圓",
+      "date": "2026-12-28",
+      "time": "150901",
+      "title": "公告本公司本週到期票據、應償還借款及利息等相關資訊",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=4416"
     },
     {
       "code": "2880",
@@ -1257,6 +1653,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=8478"
     },
     {
+      "code": "3303",
+      "company": "岱稜",
+      "date": "2026-12-28",
+      "time": "145147",
+      "title": "本公司受邀參加福邦證券舉辦之線上法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3303"
+    },
+    {
       "code": "2243",
       "company": "宏旭-KY",
       "date": "2026-12-28",
@@ -1264,6 +1669,15 @@
       "title": "公告本公司董事會決議更換會計師事務所及簽證會計師",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2243"
+    },
+    {
+      "code": "3339",
+      "company": "泰谷",
+      "date": "2026-12-28",
+      "time": "143851",
+      "title": "公告本公司受邀參加福邦證券舉辦之線上法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3339"
     },
     {
       "code": "2059",
@@ -1347,6 +1761,15 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6873"
     },
     {
+      "code": "6791",
+      "company": "虎門科技",
+      "date": "2026-12-28",
+      "time": "141719",
+      "title": "本公司受邀參加富邦證券所舉辦之法說會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6791"
+    },
+    {
       "code": "6873",
       "company": "泓德能源",
       "date": "2026-12-28",
@@ -1374,6 +1797,24 @@
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1444"
     },
     {
+      "code": "5276",
+      "company": "達輝-KY",
+      "date": "2026-12-28",
+      "time": "141423",
+      "title": "代重要子公司Huan Hsin Electrical SysteM\r\nSdn Bhd向關係人取得使用權資產",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5276"
+    },
+    {
+      "code": "3597",
+      "company": "映興",
+      "date": "2026-12-28",
+      "time": "141350",
+      "title": "本公司受邀參加德信證券舉辦之法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3597"
+    },
+    {
       "code": "2515",
       "company": "中工",
       "date": "2026-12-28",
@@ -1399,6 +1840,15 @@
       "title": "公告本公司副總經理、代理發言人異動",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1538"
+    },
+    {
+      "code": "6841",
+      "company": "長佳智能",
+      "date": "2026-12-28",
+      "time": "140014",
+      "title": "公告本公司董事會決議向關係人取得使用權資產(更正事實發生日)",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6841"
     },
     {
       "code": "2305",
@@ -1444,6 +1894,24 @@
       "title": "公告本公司國內第六次有擔保轉換公司債受託人異動",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=1316"
+    },
+    {
+      "code": "6785",
+      "company": "昱展新藥",
+      "date": "2026-12-28",
+      "time": "134114",
+      "title": "公告本公司收到「STABLE PHARMACEUTICAL COMPOSITION OF\r\nBUPRENORPHINE AND PREPARATION METHOD AND USE THEREOF」\r\n台灣專利核准審定書。",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6785"
+    },
+    {
+      "code": "5904",
+      "company": "寶雅*",
+      "date": "2026-12-28",
+      "time": "133446",
+      "title": "公告本公司董事會通過設置永續長",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5904"
     },
     {
       "code": "4977",
@@ -1525,6 +1993,15 @@
       "title": "澄清媒體報導",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3596"
+    },
+    {
+      "code": "6496",
+      "company": "科懋",
+      "date": "2026-12-28",
+      "time": "101038",
+      "title": "公告本公司受邀參加玉山金控舉辦之法人說明會",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6496"
     },
     {
       "code": "6870",
@@ -133125,32 +133602,24 @@
     },
     {
       "source": "TPEx Open Data OTC",
-      "rows": 0,
-      "notices": 0,
-      "ok": false,
-      "error": "HTTP Error 525: <none>"
+      "rows": 53,
+      "notices": 53,
+      "ok": true
     },
     {
       "source": "TPEx 官方市場重大訊息",
       "notices": 0,
-      "ok": false,
-      "error": "HTTP Error 525: <none>"
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-27",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-26",
-      "notices": 0,
-      "ok": false
+      "ok": true
     },
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-29",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-30",
       "notices": 0,
       "ok": false
     },
@@ -133162,19 +133631,25 @@
     },
     {
       "source": "MOPS 重大訊息",
+      "date": "2026-12-27",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
       "date": "2026-12-25",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "notices": 0,
       "ok": false
     },
