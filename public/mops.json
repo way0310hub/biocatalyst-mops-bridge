@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-30T22:59:23.085380+08:00",
+  "fetchedAt": "2026-12-31T05:13:08.290052+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
-  "historyFrom": "2025-12-30",
-  "historyTo": "2026-12-30",
+  "historyFrom": "2025-12-31",
+  "historyTo": "2026-12-31",
   "notices": [
     {
       "code": "2901",
@@ -135607,15 +135607,6 @@
       "title": "代重要子公司Belite Bio, Inc公告完成現金增資(補充公告)",
       "source": "MOPS 歷史重大訊息（官方網頁查詢）",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6696"
-    },
-    {
-      "code": "6696",
-      "company": "仁新*",
-      "date": "2025-12-30",
-      "time": "07:54:54",
-      "title": "代重要子公司Belite Bio, Inc公告完成現金增資(補充公告)",
-      "source": "MOPS 歷史重大訊息（官方網頁查詢）",
-      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6696"
     }
   ],
   "sourceStats": [
@@ -135638,7 +135629,7 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "notices": 0,
       "ok": false
     },
@@ -135650,31 +135641,31 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-29",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-30",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-26",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-23",
+      "date": "2026-12-29",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-24",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-27",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-26",
       "notices": 0,
       "ok": false
     },
