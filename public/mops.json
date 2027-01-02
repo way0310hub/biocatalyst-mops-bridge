@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2027-01-02T09:27:18.298125+08:00",
+  "fetchedAt": "2027-01-02T16:18:29.715869+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2026-01-02",
   "historyTo": "2027-01-02",
@@ -13,6 +13,51 @@
       "title": "公告本公司2026年度限制員工權利新股增資基準日",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6933"
+    },
+    {
+      "code": "6870",
+      "company": "騰雲*",
+      "date": "2027-01-01",
+      "time": "70002",
+      "title": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」，\r\n公告期間：115年12月01日至116年02月28日。",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6870"
+    },
+    {
+      "code": "6474",
+      "company": "維夫拉克控股",
+      "date": "2027-01-01",
+      "time": "70002",
+      "title": "公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股\r\n股份有限公司」，公告期間：115年11月16日至116年2月15日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6474"
+    },
+    {
+      "code": "3489",
+      "company": "長耀地產",
+      "date": "2027-01-01",
+      "time": "70002",
+      "title": "公告本公司名稱由「森寶開發股份有限公司」更名為 \r\n「長耀地產投資股份有限公司」，公告期間：\r\n115年11月4日至116年2月3日",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3489"
+    },
+    {
+      "code": "6264",
+      "company": "富裔",
+      "date": "2027-01-01",
+      "time": "214641",
+      "title": "公告本公司擬處分不動產予子公司快意管理顧問(股)公司，\r\n並以不動產作價抵繳增資股款",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6264"
+    },
+    {
+      "code": "6264",
+      "company": "富裔",
+      "date": "2027-01-01",
+      "time": "214527",
+      "title": "公告本公司擬處分不動產予子公司富永營造(股)公司，\r\n並以不動產作價抵繳增資股款案。",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6264"
     },
     {
       "code": "6446",
@@ -31,6 +76,60 @@
       "title": "公告本公司自行結算115年12月合併營收約新台幣11.53億元。",
       "source": "TWSE Open Data",
       "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2402"
+    },
+    {
+      "code": "5227",
+      "company": "立凱-KY",
+      "date": "2027-01-01",
+      "time": "183650",
+      "title": "公告本公司暨子公司立凱電台灣與美國策略夥伴\r\n簽署合資框架協議-修正",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5227"
+    },
+    {
+      "code": "5227",
+      "company": "立凱-KY",
+      "date": "2027-01-01",
+      "time": "174146",
+      "title": "公告本公司暨子公司立凱電台灣與美國策略夥伴\r\n簽署合資框架協議",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=5227"
+    },
+    {
+      "code": "3276",
+      "company": "宇環",
+      "date": "2027-01-01",
+      "time": "165530",
+      "title": "代重要子公司志昱科技股份有限公司公告\r\n法人董事代表人胡秀杏辭職",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3276"
+    },
+    {
+      "code": "3276",
+      "company": "宇環",
+      "date": "2027-01-01",
+      "time": "165516",
+      "title": "公告本公司法人董事指派代表人",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3276"
+    },
+    {
+      "code": "3276",
+      "company": "宇環",
+      "date": "2027-01-01",
+      "time": "165458",
+      "title": "公告本公司董事胡秀杏辭職",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=3276"
+    },
+    {
+      "code": "6872",
+      "company": "浩宇生醫",
+      "date": "2027-01-01",
+      "time": "145552",
+      "title": "公告本公司法人董事代表人改派",
+      "source": "TPEx Open Data OTC",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6872"
     },
     {
       "code": "2540",
@@ -139110,8 +139209,8 @@
     },
     {
       "source": "TPEx Open Data OTC",
-      "rows": 75,
-      "notices": 75,
+      "rows": 11,
+      "notices": 11,
       "ok": true
     },
     {
@@ -139121,13 +139220,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2027-01-01",
+      "date": "2026-12-31",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "notices": 0,
       "ok": false
     },
@@ -139145,12 +139244,6 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-26",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
       "date": "2026-12-28",
       "notices": 0,
       "ok": false
@@ -139158,6 +139251,12 @@
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-29",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
+      "date": "2026-12-26",
       "notices": 0,
       "ok": false
     },
