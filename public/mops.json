@@ -1,10 +1,46 @@
 {
   "ok": true,
-  "fetchedAt": "2027-01-02T04:16:13.757241+08:00",
+  "fetchedAt": "2027-01-02T09:27:18.298125+08:00",
   "source": "MOPS + TWSE／TPEx Open Data",
   "historyFrom": "2026-01-02",
   "historyTo": "2027-01-02",
   "notices": [
+    {
+      "code": "6933",
+      "company": "AMAX-KY",
+      "date": "2027-01-01",
+      "time": "92125",
+      "title": "公告本公司2026年度限制員工權利新股增資基準日",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6933"
+    },
+    {
+      "code": "6446",
+      "company": "藥華藥",
+      "date": "2027-01-01",
+      "time": "203009",
+      "title": "本公司已向美國FDA申請進行PD-1-IL-2v雙特異性抗體\r\n融合蛋白PEC3001用於治療末期實體腫瘤患者之第一期臨床\r\n試驗（IND）",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=6446"
+    },
+    {
+      "code": "2402",
+      "company": "毅嘉",
+      "date": "2027-01-01",
+      "time": "183904",
+      "title": "公告本公司自行結算115年12月合併營收約新台幣11.53億元。",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2402"
+    },
+    {
+      "code": "2540",
+      "company": "愛山林",
+      "date": "2027-01-01",
+      "time": "124434",
+      "title": "公告本公司普通公司債(B86311)受託人及代理還本付息機構\r\n異動",
+      "source": "TWSE Open Data",
+      "url": "https://mops.twse.com.tw/mops/#/web/t146sb05?companyId=2540"
+    },
     {
       "code": "2109",
       "company": "華豐",
@@ -139068,8 +139104,8 @@
   "sourceStats": [
     {
       "source": "TWSE Open Data",
-      "rows": 142,
-      "notices": 142,
+      "rows": 4,
+      "notices": 4,
       "ok": true
     },
     {
@@ -139091,6 +139127,12 @@
     },
     {
       "source": "MOPS 重大訊息",
+      "date": "2026-12-31",
+      "notices": 0,
+      "ok": false
+    },
+    {
+      "source": "MOPS 重大訊息",
       "date": "2026-12-30",
       "notices": 0,
       "ok": false
@@ -139103,19 +139145,13 @@
     },
     {
       "source": "MOPS 重大訊息",
-      "date": "2026-12-31",
+      "date": "2026-12-26",
       "notices": 0,
       "ok": false
     },
     {
       "source": "MOPS 重大訊息",
       "date": "2026-12-28",
-      "notices": 0,
-      "ok": false
-    },
-    {
-      "source": "MOPS 重大訊息",
-      "date": "2026-12-26",
       "notices": 0,
       "ok": false
     },
